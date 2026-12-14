@@ -22,7 +22,6 @@
   </a>
   <img src="https://img.shields.io/badge/Experience-1%20Year-10B981?style=for-the-badge&logo=briefcase&logoColor=white" alt="1 Year Experience" />
   <img src="https://img.shields.io/badge/Location-Andhra%20Pradesh%2C%20India-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=Tutipati-Anand-Kumar&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 </div>
