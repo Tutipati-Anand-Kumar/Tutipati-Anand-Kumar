@@ -41,7 +41,7 @@ I am a **Full Stack Developer** specializing in the **MERN Stack, Next.js, TypeS
 
 ## 💼 Professional Experience
 
-### **Full Stack Developer — [MS Tech Hive](http://www.mstechhive.com/)**
+### **Full Stack Developer — [MS Tech Hive](http://www.mstechhive.org/)**
 **`20 Nov 2025 – 20 Nov 2026` · `1 Year`**
 
 Engineered and delivered multiple production-grade web, mobile, and desktop platforms serving healthcare, hospitality, retail, and internal business operations:
